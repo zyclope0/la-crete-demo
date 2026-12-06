@@ -1,0 +1,473 @@
+{
+  "format": "la-crete-sauvegarde",
+  "id": "campagne",
+  "gameVersion": "0.3.1-alpha.1",
+  "saveFormat": 4,
+  "rulesVersion": "regles-1",
+  "revision": 51,
+  "misAJourA": "2030-01-01T00:05:56.000Z",
+  "etat": {
+    "ecole": {
+      "horaire": "promenade"
+    },
+    "mondeId": "carte-actuelle",
+    "mondeEmpreinte": "3864c809",
+    "rulesVersion": "regles-1",
+    "seed": 1,
+    "hasard": 1,
+    "pas": 0,
+    "matinee": 7,
+    "solde": 611,
+    "recettesTotal": 0,
+    "depensesTotal": 30,
+    "xp": 334,
+    "reportServisXp": 0,
+    "achatsEffectues": [
+      "piste-aiguilles-1",
+      "liaison-secours-torrent",
+      "piste-aiguilles-2",
+      "automatisation-torrent",
+      "ouvrir-belvedere",
+      "piste-belvedere-1",
+      "ouvrir-versant-nord"
+    ],
+    "automatisations": [
+      "relais-torrent"
+    ],
+    "rechargesManuelles": [
+      "relais-torrent"
+    ],
+    "stations": [
+      {
+        "id": "station-aiguilles",
+        "ouverte": true,
+        "capaciteParMinute": 66,
+        "demandeParMinute": 72,
+        "file": 0,
+        "reportArrivees": 0,
+        "reportPlaces": 0,
+        "arriveesTotal": 0,
+        "servisTotal": 0,
+        "departsTotal": 0,
+        "recettesTotal": 0
+      },
+      {
+        "id": "station-belvedere",
+        "ouverte": true,
+        "capaciteParMinute": 218,
+        "demandeParMinute": 245,
+        "file": 0,
+        "reportArrivees": 0,
+        "reportPlaces": 0,
+        "arriveesTotal": 0,
+        "servisTotal": 0,
+        "departsTotal": 0,
+        "recettesTotal": 0
+      }
+    ],
+    "relais": [
+      {
+        "id": "relais-crete",
+        "chargePas": 6000,
+        "construit": true,
+        "enseveli": false,
+        "froid": false
+      },
+      {
+        "id": "relais-torrent",
+        "chargePas": 6000,
+        "construit": true,
+        "enseveli": false,
+        "froid": false
+      }
+    ],
+    "vehicules": [
+      {
+        "id": "vehicule-1",
+        "mission": null
+      }
+    ],
+    "gelActif": false,
+    "plaqueAnnoncee": false,
+    "emplacementsRegle": 1,
+    "regles": [
+      {
+        "id": "regle-1",
+        "type": "recharge-sous-seuil",
+        "seuilPourcent": 40,
+        "active": true
+      }
+    ],
+    "trajetRaccourci": false
+  },
+  "empire": {
+    "offre": "fondee",
+    "suivi": {
+      "matinee": 7,
+      "baseAiguilles": 0,
+      "baseBelvedere": 0
+    },
+    "valleeActive": "domaine",
+    "glacier": null,
+    "domaine": {
+      "fonde": true,
+      "dotation": 30,
+      "secteur": "col",
+      "brancheId": "branche-sud",
+      "offre": "scolaire",
+      "primesVersees": [
+        "scolaire"
+      ],
+      "officeOuvert": true,
+      "arretSecond": false,
+      "creneauActif": false,
+      "horaire": "habituel",
+      "consignes": [],
+      "enAttente": null,
+      "projet": null,
+      "club": {
+        "sorties": 4,
+        "ouvert": true,
+        "creneau": null,
+        "comptee": "col-6",
+        "reference": {
+          "matinee": 6,
+          "lieu": "branche-sud",
+          "groupe": 24,
+          "habituels": 189
+        }
+      },
+      "suiviAiguilles": null,
+      "reseau": {
+        "itineraire": "direct",
+        "geste": "retenir",
+        "partis": 24,
+        "hameaux": "decaler",
+        "chantier": null,
+        "regieClasse": false,
+        "regieHameaux": false,
+        "equipe": null,
+        "essaiEquipe": null,
+        "releve": false,
+        "classeCorrespondance": {
+          "horaireClasse": "sentier",
+          "matinee": 6,
+          "quai": "branche-sud",
+          "partis": 24,
+          "embarques": 24,
+          "bulletinLac": "dernier-depart",
+          "previsionLac": {
+            "bulletin": "dernier-depart",
+            "desserte": {
+              "horaireClasse": "sentier",
+              "equipement": "ponton",
+              "ordre": "partir"
+            },
+            "sortieCol": 24,
+            "rotations": 3,
+            "eleves": 20,
+            "recettes": 108
+          },
+          "prete": true
+        },
+        "saison": {
+          "classe": {
+            "horaireClasse": "sentier",
+            "matinee": 6,
+            "quai": "branche-sud",
+            "partis": 24,
+            "embarques": 24
+          },
+          "bulletin": "dernier-depart",
+          "equipement": "ponton",
+          "previsionLac": {
+            "bulletin": "dernier-depart",
+            "desserte": {
+              "horaireClasse": "sentier",
+              "equipement": "ponton",
+              "ordre": "partir"
+            },
+            "sortieCol": 24,
+            "rotations": 3,
+            "eleves": 20,
+            "recettes": 108
+          },
+          "buildRegisseur": {
+            "horaireClasse": "sentier",
+            "equipement": "ponton",
+            "ordre": "partir"
+          },
+          "pas": 200,
+          "consigne": "partir",
+          "ordre": null,
+          "applique": "partir"
+        },
+        "sortiesEcole": [
+          {
+            "classe": {
+              "horaireClasse": "traverse",
+              "matinee": 5,
+              "quai": "branche-nord",
+              "partis": 24,
+              "embarques": 24
+            },
+            "bulletin": "retardataires",
+            "equipement": "ponton",
+            "pas": 220,
+            "consigne": "partir",
+            "ordre": null,
+            "applique": "partir"
+          }
+        ],
+        "buildsLac": {
+          "retardataires": {
+            "desserte": {
+              "horaireClasse": "traverse",
+              "equipement": "ponton",
+              "ordre": "partir"
+            },
+            "delegue": true
+          },
+          "dernier-depart": {
+            "desserte": {
+              "horaireClasse": "sentier",
+              "equipement": "ponton",
+              "ordre": "partir"
+            },
+            "delegue": true
+          }
+        },
+        "caisseLac": 210,
+        "equipementLac": "ponton",
+        "lac": null
+      }
+    },
+    "dernierBilanAiguilles": {
+      "matinee": 6,
+      "servis": 857,
+      "recettes": 857,
+      "forfaitsPerdus": 648,
+      "objectifAtteint": false
+    },
+    "col": {
+      "mondeId": "vallee-du-col",
+      "seed": 1,
+      "pas": 3300,
+      "matinee": 6,
+      "solde": 2788,
+      "recettesTotal": 3288,
+      "depensesTotal": 800,
+      "achatsEffectues": [
+        "cabine-8-places"
+      ],
+      "branches": [
+        {
+          "id": "branche-nord",
+          "ouverte": true,
+          "capaciteParMinute": 0,
+          "demandeParMinute": 20,
+          "file": 0,
+          "reportArrivees": 0,
+          "reportPlaces": 0,
+          "arriveesTotal": 110,
+          "servisTotal": 110,
+          "departsTotal": 0,
+          "recettesTotal": 220
+        },
+        {
+          "id": "branche-sud",
+          "ouverte": true,
+          "capaciteParMinute": 0,
+          "demandeParMinute": 45,
+          "file": 36,
+          "reportArrivees": 300,
+          "reportPlaces": 0,
+          "arriveesTotal": 274,
+          "servisTotal": 216,
+          "departsTotal": 39,
+          "recettesTotal": 432
+        }
+      ],
+      "ordreManuel": null,
+      "dernierDepart": "branche-nord",
+      "dernierOrigine": "alternance",
+      "dernierChargement": 4,
+      "prochainDepartPas": 3360,
+      "cabines": [
+        {
+          "brancheId": "branche-nord",
+          "cabines": 28,
+          "embarques": 110,
+          "placesVides": 114
+        },
+        {
+          "brancheId": "branche-sud",
+          "cabines": 27,
+          "embarques": 216,
+          "placesVides": 0
+        }
+      ],
+      "exploitation": {
+        "bulletinId": "vent-du-nord",
+        "bulletinVoulu": null,
+        "projetEpingle": null,
+        "privilegieId": null,
+        "cycleConsigne": 0,
+        "clubQuai": null,
+        "cycleClub": 55,
+        "groupeEnFile": {
+          "branche-sud": 0
+        },
+        "navette": null,
+        "corrections": 0,
+        "serieParQuai": {
+          "branche-nord": 0,
+          "branche-sud": 1
+        },
+        "pireSerie": 1,
+        "devantNavette": {
+          "branche-sud": 0
+        },
+        "reservations": [
+          {
+            "id": "scolaire",
+            "pas": 1210,
+            "brancheId": "branche-sud",
+            "taille": 24,
+            "arrivee": true,
+            "entres": 24,
+            "refuses": 0,
+            "embarques": 24,
+            "devant": 0
+          },
+          {
+            "id": "hameaux",
+            "pas": 2110,
+            "brancheId": "branche-sud",
+            "taille": 20,
+            "arrivee": true,
+            "entres": 3,
+            "refuses": 17,
+            "embarques": 3,
+            "devant": 0
+          }
+        ]
+      }
+    },
+    "mandatsTenus": [
+      "ecole"
+    ],
+    "photoCol": {
+      "mondeId": "vallee-du-col",
+      "seed": 1,
+      "pas": 0,
+      "matinee": 6,
+      "solde": 2136,
+      "recettesTotal": 2636,
+      "depensesTotal": 800,
+      "achatsEffectues": [
+        "cabine-8-places"
+      ],
+      "branches": [
+        {
+          "id": "branche-nord",
+          "ouverte": true,
+          "capaciteParMinute": 0,
+          "demandeParMinute": 20,
+          "file": 0,
+          "reportArrivees": 0,
+          "reportPlaces": 0,
+          "arriveesTotal": 0,
+          "servisTotal": 0,
+          "departsTotal": 0,
+          "recettesTotal": 0
+        },
+        {
+          "id": "branche-sud",
+          "ouverte": true,
+          "capaciteParMinute": 0,
+          "demandeParMinute": 45,
+          "file": 0,
+          "reportArrivees": 0,
+          "reportPlaces": 0,
+          "arriveesTotal": 0,
+          "servisTotal": 0,
+          "departsTotal": 0,
+          "recettesTotal": 0
+        }
+      ],
+      "ordreManuel": null,
+      "dernierDepart": null,
+      "dernierOrigine": "manuel",
+      "dernierChargement": 0,
+      "prochainDepartPas": 60,
+      "cabines": [
+        {
+          "brancheId": "branche-nord",
+          "cabines": 0,
+          "embarques": 0,
+          "placesVides": 0
+        },
+        {
+          "brancheId": "branche-sud",
+          "cabines": 0,
+          "embarques": 0,
+          "placesVides": 0
+        }
+      ],
+      "exploitation": {
+        "bulletinId": "vent-du-nord",
+        "bulletinVoulu": null,
+        "projetEpingle": null,
+        "privilegieId": null,
+        "cycleConsigne": 0,
+        "clubQuai": null,
+        "cycleClub": 0,
+        "groupeEnFile": {},
+        "navette": null,
+        "corrections": 0,
+        "serieParQuai": {},
+        "pireSerie": 0,
+        "devantNavette": {
+          "branche-sud": 0
+        },
+        "reservations": [
+          {
+            "id": "scolaire",
+            "pas": 1210,
+            "brancheId": "branche-sud",
+            "taille": 24,
+            "arrivee": false,
+            "entres": 0,
+            "refuses": 0,
+            "embarques": 0
+          },
+          {
+            "id": "hameaux",
+            "pas": 2110,
+            "brancheId": "branche-sud",
+            "taille": 20,
+            "arrivee": false,
+            "entres": 0,
+            "refuses": 0,
+            "embarques": 0
+          }
+        ]
+      }
+    },
+    "hautsFaits": [
+      "pointe",
+      "office"
+    ],
+    "temps": {
+      "aiguilles": {
+        "actifMs": 1981500,
+        "pas": 19800
+      },
+      "col": {
+        "actifMs": 1885700,
+        "pas": 18855
+      }
+    }
+  }
+}
